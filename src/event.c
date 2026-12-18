@@ -95,7 +95,7 @@ handleSyncAlarm (CompWindow *w)
 	if (resizeWindow (w,
 			  w->syncX, w->syncY,
 			  w->syncWidth, w->syncHeight,
-			  w->syncBorderWidth))
+			  w->syncBorderWidth) || w->attrib.override_redirect)
 	{
 	    XRectangle *rects;
 	    int	       nDamage;
